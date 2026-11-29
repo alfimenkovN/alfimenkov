@@ -1,0 +1,7 @@
+name = "nikita-leads"
+main = "worker.js"
+compatibility_date = "2026-11-29"
+
+[vars]
+# Exact website origin (scheme + host only; no /alfimenkov/ path).
+ALLOWED_ORIGIN = "https://alfimenkovn.github.io"
