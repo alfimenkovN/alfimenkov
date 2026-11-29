@@ -1,0 +1,7 @@
+name = "nikita-leads"
+main = "worker.js"
+compatibility_date = "2026-11-29"
+
+[vars]
+# Замените на точный адрес опубликованного сайта, без завершающего слэша.
+ALLOWED_ORIGIN = "https://YOUR-SITE-DOMAIN"
